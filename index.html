@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Lesson 20</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="src/css/style.css">
+    <script src="src/js/app.js" defer></script>
+</head>
+<body>
+    <section class="top-section container">
+        <div class="clock-container">
+            <div id="digital-clock">00:00:00 PM</div>
+        </div>
+        <div class="countdown-container">
+            <h3>მომდევნო ლექციამდე დარჩა:</h3>
+            <div id="countdown"></div>
+        </div>
+    </section>
+
+    <section class="container">
+        <div class="slider-wrapper">
+            <div class="slides">
+                <div class="slide active">
+                    <img src="src/img/1.jpg" alt="">
+                </div>
+                <div class="slide">
+                    <img src="src/img/2.jpg" alt="">
+                </div>
+                <div class="slide">
+                    <img src="src/img/3.jpg" alt="">
+                </div>
+                <div class="slide">
+                    <img src="src/img/4.jpg" alt="">
+                </div>
+            </div>
+            <div class="slide-btns">
+                <button id="prev">prev</button>
+                <button id="next">next</button>
+            </div>
+            <div class="pagination-btns">
+                <button data-slide-number="1" class="active"></button>
+                <button data-slide-number="2"></button>
+                <button data-slide-number="3"></button>
+                <button data-slide-number="4"></button>
+            </div>
+        </div>
+    </section>
+</body>
+</html>
